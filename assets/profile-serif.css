@@ -2,7 +2,6 @@
   --ink: #503424;
   --link: #844725;
   --soft: #76543e;
-  --line: #bba58d;
   background: #f8f3e7;
   color: var(--ink);
   font: 15px/1.55 Times, "Times New Roman", serif;
@@ -24,17 +23,7 @@ h1, h2 {
   line-height: 1.18;
 }
 h1 { font-size: 1.92rem; margin-bottom: 4px }
-h2 {
-  display: flex;
-  align-items: center;
-  gap: 1.1rem;
-  margin: 0 0 1.05rem;
-}
-h2::after {
-  content: "";
-  flex: 1;
-  border-top: 1px solid var(--line);
-}
+h2 { margin-bottom: .92rem }
 p { text-wrap: pretty }
 h3, article p { text-wrap: balance }
 a {

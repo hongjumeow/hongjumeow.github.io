@@ -5,99 +5,65 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Hongju Jeong — Electrical Engineering, KAIST</title>
   <meta name="description" content="Hongju Jeong is a Ph.D. student in the Smart Sound Lab at KAIST studying binaural sound event localization and detection.">
+  <meta name="theme-color" content="#f8f3e7">
   <link rel="canonical" href="https://hongjumeow.github.io/">
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
-  <link rel="preload" href="./assets/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/profile.css">
-  <script>try { if (localStorage.getItem('hj-paper') === 'sage') document.documentElement.dataset.paper = 'sage' } catch {}</script>
-  <script defer src="./assets/profile.js"></script>
+  <link rel="preload" href="./assets/fonts/courier-prime-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/special-elite-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/typewriter.css">
+  <script defer src="./assets/citation.js"></script>
 </head>
 <body>
-  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
-    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.23c-3.21.69-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.17 1.19a11 11 0 0 1 5.77 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.41-2.69 5.38-5.26 5.68.42.36.78 1.06.78 2.14v3.24c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
     <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1.4h17.2a2 2 0 0 1 2 2v17.2a2 2 0 0 1-2 2H3.4a2 2 0 0 1-2-2V3.4a2 2 0 0 1 2-2ZM4.5 9.2h3.2v10H4.5Zm1.6-4.9a1.85 1.85 0 1 0 .01 3.7 1.85 1.85 0 0 0-.01-3.7Zm3.6 4.9h3v1.36h.05c.42-.8 1.43-1.65 2.98-1.65 3.19 0 3.78 2.1 3.78 4.83v5.46h-3.12v-4.84c0-1.15-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92H9.7Z"/></symbol>
+    <symbol id="web" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/>
+      <ellipse cx="12" cy="12" rx="4.4" ry="9.5"/>
+      <path d="M2.5 12H21.5"/>
+    </symbol>
   </svg>
-  <a href="#about" class="skip">Skip to profile</a>
-  <header class="wrap">
-    <a href="#about" class="monogram" aria-label="HJ. — Hongju Jeong, home">HJ<span>.</span></a>
-    <nav aria-label="Main">
-      <a href="#about" aria-current="location">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="paper" role="group" aria-label="Background color" hidden>
-      <button type="button" value="beige" aria-label="Beige background" title="Beige" aria-pressed="true"></button>
-      <button type="button" value="sage" aria-label="Light green background" title="Light green" aria-pressed="false"></button>
-    </div>
-  </header>
-  <main class="wrap">
-    <section class="intro" id="about" aria-labelledby="name">
-      <div class="bio">
-        <h1 id="name">Hongju Jeong</h1>
-        <p class="role"><em>Ph.D. Student</em> <span>·</span> KAIST</p>
-        <p class="affiliation">Department of Electrical Engineering<br>
-          <a href="https://sound.kaist.ac.kr/">Smart Sound Lab <svg class="icon"><use href="#out"/></svg></a>
-        </p>
-        <p class="statement">I work on binaural sound event localization and detection. I study how two microphones can help identify and locate overlapping sounds in reverberant rooms.</p>
-        <div class="profiles">
-          <a href="mailto:hongjuj0329@kaist.ac.kr"><svg class="icon"><use href="#envelope"/></svg>Email</a>
-          <a href="https://github.com/hongjumeow"><svg class="icon"><use href="#git"/></svg>GitHub</a>
-          <a href="https://www.linkedin.com/in/hongju-jeong-18a801224"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
-        </div>
-      </div>
-      <figure class="plate" aria-label="Acoustic illustrations">
-        <div class="diagram">
-          <img id="figure" width="560" height="352" src="./assets/field.svg" alt="Two interwoven sets of curves illustrate the signals at the left and right ears.">
-        </div>
-        <figcaption>
-          <button hidden class="previous" aria-label="Previous illustration"><svg class="icon"><use href="#arrow"/></svg></button>
-          <span aria-live="polite" aria-atomic="true" class="caption"><span id="number">Fig. 1</span><i id="diagram-name">Binaural waveforms</i></span>
-          <button hidden class="next" aria-label="Next illustration"><svg class="icon"><use href="#arrow"/></svg></button>
-        </figcaption>
-      </figure>
-    </section>
 
-    <section id="research" aria-labelledby="interests">
-      <h2 id="interests">Research Interests</h2>
-      <div class="topics">
-        <article>
-          <img alt="" width="72" height="58" src="./assets/binaural.svg">
-          <h3>Binaural Hearing</h3>
-          <p>How differences in timing and level between two ears reveal a sound’s direction.</p>
-        </article>
-        <article>
-          <img alt="" width="72" height="58" src="./assets/localization.svg">
-          <h3>Sound Localization</h3>
-          <p>Estimating the positions of several sound sources at once in three dimensions.</p>
-        </article>
-        <article>
-          <img alt="" width="72" height="58" src="./assets/detection.svg">
-          <h3>Sound Event Detection</h3>
-          <p>Identifying which sounds occur and when they start and stop, even as they overlap.</p>
-        </article>
-      </div>
+  <header id="about">
+    <img class="portrait" src="./assets/hongju.jpg" alt="Hongju Jeong" width="1179" height="1636">
+    <div class="identity">
+      <h1>Hongju Jeong</h1>
+      <p>Ph.D. Student at KAIST</p>
+    </div>
+
+    <!-- Bio: edit this paragraph to change your introduction. -->
+    <p class="bio">Hi! I’m Hongju. I study how machines can listen to the world with two microphones.</p>
+
+    <address id="contact">
+      <a href="mailto:hongjuj0329@kaist.ac.kr"><svg aria-hidden="true"><use href="#envelope"/></svg>hongjuj0329@kaist.ac.kr</a>
+      <a href="https://github.com/hongjumeow"><svg aria-hidden="true"><use href="#git"/></svg>github.com/hongjumeow</a>
+      <a href="https://www.linkedin.com/in/hongju-jeong-18a801224"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+      <a href="https://sound.kaist.ac.kr/"><svg aria-hidden="true"><use href="#web"/></svg>Smart Sound Lab</a>
+    </address>
+  </header>
+
+  <main>
+    <section id="research">
+      <h2>Research</h2>
+      <p>When two people speak at once, you can often tell where each voice is coming from. Can a machine do the same, even in a room full of echoes?</p>
+      <p>I work on <strong>binaural sound event localization and detection</strong>. I use differences between the signals at two microphones to figure out which sounds overlap and where each one comes from.</p>
     </section>
 
     <section id="publications" aria-labelledby="papers">
       <h2 id="papers">Publications</h2>
-      <article class="paper-entry">
-        <div class="venue">AAAI 2027</div>
-        <div>
-          <h3><a href="https://arxiv.org/abs/2612.03887">BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation</a></h3>
-          <p class="authors"><strong>Hongju Jeong</strong>, Jung-Woo Choi</p>
-          <p class="conference"><em>AAAI Conference on Artificial Intelligence</em> · Accepted</p>
-          <div class="resources">
-            <a href="https://arxiv.org/pdf/2612.03887">PDF <svg class="icon"><use href="#out"/></svg></a>
-            <a href="https://arxiv.org/abs/2612.03887">arXiv <svg class="icon"><use href="#out"/></svg></a>
-            <details>
-              <summary>BibTeX</summary>
-              <div class="citation">
-                <button type="button" class="copy" hidden aria-live="polite">Copy</button>
-                <pre><code>@misc{jeong2026bl3ss,
+      <article>
+        <h3><a href="https://arxiv.org/abs/2612.03887">BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation</a></h3>
+        <p class="authors">Hongju Jeong and Jung-Woo Choi</p>
+        <p class="venue"><strong>AAAI 2027</strong> (accepted)</p>
+        <div class="resources">
+          <a href="https://arxiv.org/pdf/2612.03887">PDF</a>
+          <a href="https://arxiv.org/abs/2612.03887">arXiv</a>
+          <details>
+            <summary>BibTeX</summary>
+            <div class="citation">
+              <button type="button" hidden aria-live="polite">Copy</button>
+              <pre><code>@misc{jeong2026bl3ss,
   title = {{BL3SS}: Binaural Localization Beyond Geometric Limitations and Room Reverberation},
   author = {Jeong, Hongju and Choi, Jung-Woo},
   year = {2026},
@@ -106,20 +72,45 @@
   primaryClass = {eess.AS},
   url = {https://arxiv.org/abs/2612.03887}
 }</code></pre>
-              </div>
-            </details>
-          </div>
+            </div>
+          </details>
         </div>
       </article>
     </section>
-    <section id="contact" aria-labelledby="get-in-touch">
-      <h2 id="get-in-touch">Contact</h2>
-      <address>
-        <a class="email" href="mailto:hongjuj0329@kaist.ac.kr">hongjuj0329@kaist.ac.kr <svg class="icon"><use href="#out"/></svg></a>
-        <p><a href="https://sound.kaist.ac.kr/members/our-team">Smart Sound Lab</a>, KAIST<br>Daejeon, Republic of Korea</p>
-      </address>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article>
+        <h3>Ph.D. in Electrical Engineering</h3>
+        <p>KAIST · Department of Electrical Engineering</p>
+        <p class="note">In progress</p>
+      </article>
+      <article>
+        <h3>Master’s degree</h3>
+        <p>KAIST · Smart Sound Lab</p>
+      </article>
     </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <h3>Doctoral research</h3>
+        <p>Smart Sound Lab, KAIST · Daejeon, South Korea</p>
+        <p class="note">Binaural localization of multiple sound sources in reverberant rooms.</p>
+      </article>
+    </section>
+
+    <section id="awards">
+      <h2>Awards</h2>
+      <!-- Add an article for each award. The section appears automatically.
+      <article>
+        <h3>Award name</h3>
+        <p>Organization · Year</p>
+      </article>
+      -->
+    </section>
+
+    <footer><a href="#about">back to top ↑</a></footer>
   </main>
-  <footer class="wrap"><span>© Hongju Jeong</span><a href="#about">Back to top <svg class="icon"><use href="#arrow"/></svg></a></footer>
 </body>
 </html>

@@ -86,15 +86,6 @@ main { container-type: inline-size }
 }
 .awards time { white-space: nowrap }
 .awards time, .period { color: var(--soft); font-variant-numeric: tabular-nums }
-.awards a {
-  justify-self: start;
-  color: inherit;
-  text-decoration: none;
-}
-.awards a:hover, .awards a:focus-visible {
-  color: var(--link);
-  text-decoration: underline;
-}
 :is(#education, #experience) article {
   display: grid;
   grid-template-columns: 1fr auto;

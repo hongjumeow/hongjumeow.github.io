@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#f8f3e7">
   <link rel="canonical" href="https://hongjumeow.github.io/">
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/profile-serif.css">
+  <link rel="stylesheet" href="./assets/profile-serif.css?v=3">
   <script defer src="./assets/citation.js"></script>
 </head>
 <body id="top">
@@ -24,7 +24,9 @@
   </svg>
 
   <header id="about">
-    <img class="portrait" src="./assets/portrait.jpg" alt="Hongju Jeong" width="342" height="439">
+    <div class="portrait">
+      <img src="./assets/hongju-outdoors.jpg" alt="Hongju Jeong" width="540" height="720">
+    </div>
     <div class="identity">
       <h1>Hongju Jeong</h1>
       <p>Ph.D. Student at KAIST</p>
@@ -36,7 +38,7 @@
     <address id="contact">
       <a href="mailto:hongjuj0329@kaist.ac.kr"><svg aria-hidden="true"><use href="#envelope"/></svg>hongjuj0329@kaist.ac.kr</a>
       <a href="https://github.com/hongjumeow"><svg aria-hidden="true"><use href="#git"/></svg>github.com/hongjumeow</a>
-      <a href="https://www.linkedin.com/in/hongju-jeong-18a801224"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+      <a href="https://www.linkedin.com/in/hongju-jeong-18a801224/"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
       <a href="https://sound.kaist.ac.kr/"><svg aria-hidden="true"><use href="#web"/></svg>Smart Sound Lab</a>
     </address>
   </header>
@@ -78,21 +80,20 @@
 
     <section id="awards">
       <h2>Awards</h2>
-      <article>
-        <h3>5th Place · ICASSP 2027 RMS-AQA Challenge</h3>
-        <p>Team SpatialLM-R, KAIST</p>
-        <p class="resources"><a href="https://rmsaqachallenge.github.io/leaderboard/">Leaderboard</a><a href="https://rmsaqachallenge.github.io/reports/SpatialLM-R_KAIST.pdf">Technical report</a></p>
-      </article>
-      <article>
-        <h3>Best Student Paper Award</h3>
-        <p>KSNVE Fall Conference · Yeosu, South Korea · 2026</p>
-        <p class="resources"><a href="https://ksnve.org/papers/p036">Binaural Speech Separation Using Slot Attention</a></p>
-      </article>
-      <article>
-        <h3>Best Teaching Assistant Award</h3>
-        <p>KAIST · Spring 2025</p>
-        <p class="resources"><a href="https://ee.kaist.ac.kr/my-ee/">EE.20015 · EE Career Design I</a></p>
-      </article>
+      <ul class="awards">
+        <li>
+          <time datetime="2027">2027</time>
+          <span><strong>5th Place</strong>, <a href="https://rmsaqachallenge.github.io/leaderboard/" aria-label="ICASSP RMS-AQA Challenge leaderboard">ICASSP RMS-AQA<span class="long"> Challenge</span></a> · <a href="https://rmsaqachallenge.github.io/reports/SpatialLM-R_KAIST.pdf" aria-label="Team SpatialLM-R technical report"><span class="long">Team SpatialLM-R</span><span class="short">Report</span></a></span>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <span><strong>Best Student Paper Award</strong>, <a href="https://ksnve.org/papers/p036" aria-label="KSNVE Fall Conference paper in Yeosu">KSNVE<span class="long"> Fall Conference</span></a><span class="long"> · Yeosu</span></span>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <span><strong>Best TA Award</strong>, KAIST · <a href="https://ee.kaist.ac.kr/my-ee/" aria-label="EE.20015 EE Career Design I">EE.20015<span class="long"> EE Career Design I</span></a><span class="long"> (Spring)</span></span>
+        </li>
+      </ul>
     </section>
 
     <section id="education">
@@ -111,14 +112,26 @@
     <section id="experience">
       <h2>Experience</h2>
       <article>
-        <h3>Doctoral research</h3>
-        <p>Smart Sound Lab, KAIST · Daejeon, South Korea</p>
-        <p class="note">Binaural localization of multiple sound sources in reverberant rooms.</p>
+        <h3>Chief Technology Officer (CTO)</h3>
+        <p class="period"><time datetime="2026-07">Jul 2026</time> – Present</p>
+        <p>Transient Lab · Daejeon, South Korea</p>
       </article>
       <article>
-        <h3>Teaching Assistant</h3>
-        <p>EE.20015 · EE Career Design I</p>
-        <p class="note">KAIST · Spring 2025</p>
+        <h3>Undergraduate Researcher</h3>
+        <p class="period"><time datetime="2024-01">Jan 2024</time> – <time datetime="2024-08">Aug 2024</time></p>
+        <p>Smart Sound Lab, KAIST · Internship</p>
+      </article>
+      <article>
+        <h3>Web Developer Intern</h3>
+        <p class="period"><time datetime="2021-09">Sep 2021</time> – <time datetime="2022-09">Sep 2022</time></p>
+        <p>EntreReality · Daejeon, South Korea</p>
+        <p class="note">3D web application development</p>
+      </article>
+      <article>
+        <h3>Engineering Intern</h3>
+        <p class="period"><time datetime="2022-03">Mar 2022</time> – <time datetime="2022-08">Aug 2022</time></p>
+        <p>Hyundai Motor Company · Seoul, South Korea</p>
+        <p class="note">Computer vision for autonomous driving</p>
       </article>
     </section>
 

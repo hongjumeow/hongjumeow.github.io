@@ -101,10 +101,7 @@ main { container-type: inline-size }
 }
 :is(#education, #experience) h3 { margin: 0 }
 :is(#education, #experience) article + article { margin-top: .7rem }
-#education abbr { display: none; text-decoration: none }
 @container (max-width: 375px) {
-  #education .full-field, #education .lab-name { display: none }
-  #education abbr { display: inline }
   #education article { column-gap: .5rem }
 }
 @container (max-width: 500px) {

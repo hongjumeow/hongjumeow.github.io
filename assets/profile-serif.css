@@ -25,6 +25,7 @@ h2 {
   font-weight: 700;
   margin-bottom: .9rem;
 }
+h2 span { font-weight: 400; margin-right: .16em }
 p { text-wrap: pretty }
 h3, article p { text-wrap: balance }
 a {
@@ -80,7 +81,21 @@ section + section {
   margin-top: 1.35rem;
   padding-top: 1.25rem;
 }
-main { container-type: inline-size }
+main { container-type: inline-size; overflow-wrap: anywhere }
+main article, #talks p, .awards li {
+  position: relative;
+  padding-inline-start: 1.15rem;
+}
+:is(main article, #talks p, .awards li)::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: .3rem;
+  top: .62rem;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+}
 .awards { list-style: none; padding: 0; margin: 0 }
 .awards li {
   display: grid;
@@ -89,9 +104,10 @@ main { container-type: inline-size }
   gap: .85rem;
 }
 .awards li + li { margin-top: .64rem }
-@container (max-width: 860px) {
+@container (max-width: 880px) {
   .awards .extra { display: none }
 }
+.awards li > span { text-wrap: pretty }
 .awards time, .period { color: var(--soft); font-variant-numeric: tabular-nums }
 :is(#education, #experience) article {
   display: grid;
@@ -116,12 +132,6 @@ main { container-type: inline-size }
 }
 #research p { max-width: 82ch }
 #research p + p { margin-top: .85rem }
-#talks p, .awards {
-  white-space: nowrap;
-  overflow-x: auto;
-  scrollbar-width: thin;
-  scrollbar-color: #cabca8 transparent;
-}
 article + article { margin-top: 1.15rem }
 h3 { line-height: 1.4; margin-bottom: .25rem }
 .venue, .note { color: var(--soft) }
@@ -165,7 +175,6 @@ h3 { line-height: 1.4; margin-bottom: .25rem }
   .portrait { width: min(22vw, 86px) }
 }
 @media print {
-  #talks p, .awards { white-space: normal; overflow: visible }
   body { display: block; width: 100%; padding: 0 }
   header { position: static; max-height: none; margin-bottom: 30px; overflow: visible }
   .portrait { float: right; margin: 0; width: 120px }

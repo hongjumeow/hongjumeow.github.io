@@ -115,7 +115,15 @@ main article, #talks p, .awards li {
 #research p + p { margin-top: .85rem }
 article + article { margin-top: 1.15rem }
 h3 { line-height: 1.4; margin-bottom: .25rem }
-.venue { white-space: nowrap }
+.venue, .band { white-space: nowrap }
+.youtube-link {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  vertical-align: middle;
+}
+.youtube-link svg { width: 1.2rem; height: 1.2rem }
 #publications article {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

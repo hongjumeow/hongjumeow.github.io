@@ -78,7 +78,7 @@ header {
 }
 .portrait {
   display: block;
-  width: clamp(132px, 19vh, 182px);
+  width: 114px;
   height: auto;
   border-radius: 5px;
   margin-bottom: 1.65rem;
@@ -105,7 +105,7 @@ address svg {
   stroke-width: 1.7;
 }
 section + section { margin-top: 2.9rem }
-section:not(:has(article, p)) { display: none }
+#awards .resources { margin-top: .15rem }
 #research p + p { margin-top: .85rem }
 article + article { margin-top: 1.15rem }
 h3 { font-size: 1.07rem; line-height: 1.4; margin-bottom: .3rem }
@@ -133,7 +133,7 @@ code { font: inherit }
 footer { margin-top: 3.5rem; text-align: right; font-size: .8rem }
 @media (min-width: 851px) and (max-height: 800px) {
   body { --top: 36px }
-  .portrait { width: clamp(96px, 18vh, 140px); margin-bottom: 1.1rem }
+  .portrait { width: 100px; margin-bottom: 1.1rem }
   .bio { margin-block: .7rem }
   header { font-size: .9rem }
 }
@@ -153,7 +153,7 @@ footer { margin-top: 3.5rem; text-align: right; font-size: .8rem }
     gap: 1rem 1.35rem;
     margin-bottom: 2.5rem;
   }
-  .portrait { margin: 0; width: 112px }
+  .portrait { margin: 0; width: 94px }
   .bio, address { grid-column: 1/-1; max-width: none; margin: 0 }
   section + section { margin-top: 2.25rem }
   h1 { font-size: clamp(24px, 6.7vw, 41px) }
@@ -164,7 +164,7 @@ footer { margin-top: 3.5rem; text-align: right; font-size: .8rem }
   body { width: 87%; padding-top: 32px }
   header { column-gap: 1rem; font-size: 1rem }
   .identity p { font-size: clamp(12px, 3.5vw, 15px) }
-  .portrait { width: 22vw }
+  .portrait { width: min(22vw, 86px) }
   address a { font-size: .95rem }
 }
 @media print {

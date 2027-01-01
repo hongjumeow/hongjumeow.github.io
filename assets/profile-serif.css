@@ -50,8 +50,7 @@ header {
   margin-bottom: 1.15rem;
 }
 .identity p { color: var(--soft) }
-.bio { margin: 1rem 0 1.15rem; max-width: 31ch }
-address { display: grid; justify-items: start; font-style: normal }
+address { margin-top: 1rem; display: grid; justify-items: start; font-style: normal }
 address a, address .email {
   display: inline-flex;
   align-items: center;
@@ -146,7 +145,7 @@ h3 { line-height: 1.4; margin-bottom: .25rem }
 @media (min-width: 851px) and (max-height: 800px) {
   body { --top: 36px }
   .portrait { width: 100px; margin-bottom: 1.1rem }
-  .bio { margin-block: .7rem }
+  address { margin-top: .7rem }
 }
 @media (max-width: 1024px) {
   body { width: 81%; column-gap: 42px }
@@ -164,7 +163,7 @@ h3 { line-height: 1.4; margin-bottom: .25rem }
     margin-bottom: 2.5rem;
   }
   .portrait { margin: 0; width: 94px }
-  .bio, address { grid-column: 1/-1; max-width: none; margin: 0 }
+  address { grid-column: 1/-1; margin: 0 }
 }
 @media (max-width: 540px) {
   body { width: max(83%, min(300px, 92%)); padding-top: 32px }
@@ -175,7 +174,6 @@ h3 { line-height: 1.4; margin-bottom: .25rem }
   body { display: block; width: 100%; padding: 0 }
   header { position: static; max-height: none; margin-bottom: 30px; overflow: visible }
   .portrait { float: right; margin: 0; width: 120px }
-  .bio { max-width: 70% }
   article, h2 { break-inside: avoid }
   h2 { break-after: avoid }
 }

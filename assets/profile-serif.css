@@ -114,7 +114,7 @@ main article, #talks p, .awards li {
 #research p + p { margin-top: .85rem }
 article + article { margin-top: 1.15rem }
 h3 { line-height: 1.4; margin-bottom: .25rem }
-.venue, .band { white-space: nowrap }
+.venue, .band, .keep-together { white-space: nowrap }
 .youtube-link {
   display: inline-grid;
   place-items: center;
